@@ -1,0 +1,58 @@
+# Local runtime and downloaded models
+.venv-video/
+.venv-paraformer/
+models/
+llama-bin/
+whisper-bin/
+whisper-cuda/
+whisper-cuda-new/
+yuanbao-profile/
+ffmpeg-bin/
+__pycache__/
+*.pyc
+*.log
+
+# User uploads, transcripts, and download history stay on this computer
+uploads/
+transcripts/
+术语表.txt
+
+# Third-party source archives used for research
+source_research/
+*.zip
+
+# Credentials and local configuration
+.env
+.env.*
+*.cookie
+*cookies*.txt
+*.sqlite
+*.db
+
+# Local development environments and test artifacts
+backend/.venv/
+*.egg-info/
+.local-test-temp/
+.pytest_cache/
+.ruff_cache/
+frontend/node_modules/
+frontend/dist/
+deploy/beta/cpu/
+deploy/beta/backups/
+
+/frontend/admin-dist/
+
+# Private runtime state
+*.sqlite3
+*.pfx
+*.pem
+*.key
+*.jks
+*.keystore
+admin-key.txt
+invite.txt
+mailbox.txt
+compute.json
+*.dump
+*.bak
+var/

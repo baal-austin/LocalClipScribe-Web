@@ -1,0 +1,28 @@
+{
+  "name": "localclipscribe-web",
+  "private": true,
+  "dependencies": {
+    "@tamagui/animations-css": "3.3.3",
+    "@tamagui/button": "3.3.3",
+    "@tamagui/core": "3.3.3",
+    "@tamagui/progress": "3.3.3",
+    "@tanstack/react-query": "^5",
+    "lucide-react": "1.91.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native-web": "0.21.4"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "prettier": "^3.10.3",
+    "typescript": "6.0.3",
+    "vite": "8.4.0"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build && vite build admin --outDir ../admin-dist --emptyOutDir"
+  }
+}

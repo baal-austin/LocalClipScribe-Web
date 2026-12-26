@@ -1,0 +1,236 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f5f7f6;
+  color: #172e29;
+  font:
+    14px/1.55 system-ui,
+    "Microsoft YaHei",
+    sans-serif;
+}
+header,
+.line,
+button,
+.brand,
+form,
+.search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+header {
+  background: white;
+  padding: 15px 5vw;
+  border-bottom: 1px solid #dfe7e3;
+}
+header button {
+  margin-left: auto;
+}
+.brand {
+  font-size: 17px;
+}
+.brand svg {
+  background: #19755f;
+  color: white;
+  padding: 6px;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+}
+main {
+  max-width: 1170px;
+  margin: 36px auto;
+  padding: 0 20px;
+}
+.line {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+h1 {
+  font-size: 26px;
+}
+h2 {
+  font-size: 17px;
+}
+section,
+form,
+.login,
+nav button {
+  background: white;
+  border-radius: 16px;
+  padding: 18px 22px;
+  border: 1px solid #dde6e2;
+  box-shadow: 0 5px 20px #15362804;
+}
+nav {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 10px 0 22px;
+}
+button,
+input {
+  border: 1px solid #dbe4e0;
+  color: inherit;
+  background: white;
+  padding: 9px 13px;
+  border-radius: 9px;
+  font: inherit;
+}
+button {
+  cursor: pointer;
+  justify-content: center;
+  color: #19634e;
+}
+button:hover,
+[aria-pressed="true"] {
+  border-color: #247960;
+  background: #ecf7f1;
+}
+button:disabled {
+  opacity: 0.55;
+}
+svg {
+  width: 17px;
+  height: 17px;
+}
+nav button {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  text-align: left;
+}
+strong {
+  font-size: 26px;
+  grid-column: 1/3;
+}
+small {
+  display: block;
+  color: #647970;
+  grid-column: 1/3;
+}
+form {
+  flex-wrap: wrap;
+  align-items: end;
+  margin-bottom: 18px;
+  gap: 16px;
+}
+label input {
+  display: block;
+  margin-top: 5px;
+  max-width: 100%;
+}
+form input[type="number"] {
+  width: 120px;
+}
+.primary {
+  background: #1b765d;
+  color: white;
+}
+.primary:hover {
+  background: #125643;
+}
+.scroll {
+  overflow: auto;
+  max-height: 62vh;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+  white-space: nowrap;
+}
+td,
+th {
+  padding: 12px;
+  border-bottom: 1px solid #e9eeeb;
+}
+th {
+  position: sticky;
+  top: 0;
+  background: #f5f8f6;
+  color: #536c63;
+}
+td button {
+  display: inline-flex;
+  margin-right: 4px;
+  padding: 5px 10px;
+}
+tbody tr:hover {
+  background: #f8faf9;
+}
+.login {
+  max-width: 430px;
+  margin: 12vh auto;
+  padding: 32px;
+}
+.login form {
+  padding: 0;
+  border: 0;
+  margin-top: 28px;
+}
+.login form > *,
+.login input {
+  width: 100%;
+}
+p[role="alert"] {
+  color: #a13324;
+}
+p,
+header span {
+  color: #63776f;
+}
+@media (max-width: 640px) {
+  main {
+    padding: 0 10px;
+    margin: 12px auto;
+  }
+  nav {
+    grid-template-columns:repeat(2,1fr);
+    gap: 6px;
+  }
+  nav button {
+    padding: 10px;
+    display: block;
+    font-size: 13px;
+  }
+  nav svg,
+  header span {
+    display: none;
+  }
+  nav b {
+    display: block;
+  }
+  section {
+    padding: 10px;
+  }
+  .login {
+    margin: 8vh 12px;
+  }
+}
+
+.contentDialog {width:min(780px,90vw);max-height:82vh;padding:24px;border:0;border-radius:16px;overflow-wrap:anywhere}
+.contentDialog::backdrop {background:#10282080}
+.contentDialog button {float:right;position:sticky;top:0}
+.contentDialog summary {cursor:pointer;color:#126655;font-weight:600;padding:12px 0}
+.contentDialog pre {font:16px/1.9 system-ui;white-space:pre-wrap}
+button.purge {color:#ad332b;margin:4px}
+
+@media(min-width:641px){nav{grid-template-columns:repeat(4,minmax(0,1fr))}}
+nav strong{font-size:21px}
+.compute{max-width:920px;margin:auto}
+.compute h2{margin:0;font-size:19px}
+.compute .line{justify-content:space-between;padding:15px 0}
+.compute fieldset{padding:0;border:0;margin:0;min-width:0}
+.compute fieldset .line{border-bottom:1px solid #e4ebe7;flex-wrap:wrap}
+.compute small{margin-top:5px;line-height:1.6}
+.telemetry{display:grid;grid-template-columns:3fr 2fr;gap:14px;margin:6px 0 14px}
+.telemetry div{border-radius:14px;padding:18px;background:#eff6f3;color:#195741;font-weight:600}
+.telemetry svg{vertical-align:middle;margin-right:6px}
+.telemetry progress{width:100%;display:block;height:10px;accent-color:#19755f;margin:12px 0}
+.compute select,.compute .power{font:inherit;border-radius:10px;padding:10px 14px;border:1px solid #cbded6;background:white;color:#185944;min-width:130px}
+.compute .power[aria-checked=true]{color:white;background:#18755f}
+.computeActions{display:flex;justify-content:flex-end;gap:10px;margin-top:22px}
+.compute [role=status]{color:#1b5949;padding:12px;background:#f3f7f5;border-radius:10px}
+@media(max-width:640px){.telemetry{grid-template-columns:1fr}.compute select{min-width:108px}nav strong{font-size:17px}}
